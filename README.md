@@ -41,18 +41,15 @@ Git · GitHub
 
 Here are a few of the projects I’ve been working on (more coming soon 👀):
 
-- 💼 [TaskFlow Dashboard](https://example-taskflow.netlify.app/) — A responsive task management web app  
-- 🛒 [ShopEase E-commerce](https://example-shopease.com/) — A clean and functional online store design  
-- 🌦 [Weatherly](https://example-weatherly.netlify.app/) — Real-time weather forecast app using OpenWeather API  
-- 🧠 [ThinkNote](https://example-thinknote.vercel.app/) — A minimalist note-taking app for focused productivity  
+
 
 ---
 
 ### 💬 Let’s Connect
 
-- 🌐 [LinkedIn](https://linkedin.com/in/tendocaisey)  
-- 📧 Email: [tendocaisey@example.com](mailto:tendocaisey@example.com)  
-- 🧑‍💻 Portfolio: [www.tendocaisey.dev](https://tendocaisey.dev)  
+- 🌐 [LinkedIn](https://www.linkedin.com/in/tendo-caisey-6a02352b8/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BcQxRcRICT9yY7kyGqHtU1A%3D%3D)  
+- 📧 Email: [tendocaisey16@gmail.com](mailto:tendocaisey16@gmail.com)  
+- 🧑‍💻 Portfolio:  
 
 ---
 
